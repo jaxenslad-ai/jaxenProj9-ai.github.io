@@ -1,0 +1,32 @@
+<section>
+    <h2>About the project</h2>
+    <p> This is a turtle graphics project. I used python to crerate my own unique scene featuring 
+a house, a tree, and a sun. I used the turtle library to create the shapes and colors for each element in the scene. 
+I also added some details to make it more visually appealing, such as windows on the house and leaves on the tree. Overall, 
+I had fun creating this project and learning how to use turtle graphics in python.</p>
+    </p>
+</section>
+<link rel="stylesheet" href="styles.css" />
+<section>
+    <h2> Sample code </h2>
+    <pre>
+       def draw_rectangle(t, width, height, fill_color=None):
+    """Draw a rectangle with optional fill"""
+    if fill_color:
+        t.fillcolor(fill_color)
+        t.begin_fill()
+    for _ in range(2):
+        t.forward(width)
+        t.right(90)
+        t.forward(height)
+        t.right(90)
+    if fill_color:
+        t.end_fill() 
+    </pre>
+</section>
+
+<section>
+    <h2>Final Scene</h2>
+    <img src="Scene.png" alt ="final scene created with turtle graphics" style=" width: 100%; border-radius: 8px;"/>
+
+</section>
